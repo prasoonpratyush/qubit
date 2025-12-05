@@ -1,0 +1,52 @@
+<section id="training-services" class="services-section">
+  <div class="container">
+    <h2>Education & Training Services</h2>
+    <p class="lead">Empowering the next generation of product and technology leaders. Qubit Consulting equips new graduates and early-career professionals with practical skills, frameworks and confidence to thrive in product, technology and consulting roles.</p>
+
+    <div class="service-card">
+      <h3>Product Management Foundations</h3>
+      <p>Comprehensive program covering the product lifecycle, customer-centric strategy, roadmapping, backlog prioritization, Agile delivery, product discovery and metrics-driven decision making.</p>
+      <ul>
+        <li>Role of the Product Manager</li>
+        <li>Roadmapping & prioritization</li>
+        <li>Agile product delivery</li>
+        <li>Product discovery & user research</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Business Analysis & Requirements Engineering</h3>
+      <p>Hands-on training in requirements elicitation, process mapping, documentation, and systems thinking for IT and business projects.</p>
+      <ul>
+        <li>Requirements elicitation & user stories</li>
+        <li>Functional & non-functional requirements</li>
+        <li>Process mapping (AS-IS / TO-BE)</li>
+        <li>Working in Agile & Waterfall</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <h3>Introduction to IT-Enabled Services & Digital Delivery</h3>
+      <p>Foundational curriculum focused on cloud basics, APIs, IT operations, service delivery and introductory frameworks like ITIL, Agile and DevOps.</p>
+    </div>
+
+    <div class="service-card">
+      <h3>Consulting Skills for Early Career Professionals</h3>
+      <p>Training focused on the consulting mindset, structured problem solving, storytelling with data, stakeholder management and client-facing communication.</p>
+    </div>
+
+    <h3>Why Learn with Qubit Consulting?</h3>
+    <ul>
+      <li><strong>Real-world expertise:</strong> Delivered by practitioners with hands-on experience.</li>
+      <li><strong>Industry-aligned curriculum:</strong> Designed to meet employer needs.</li>
+      <li><strong>Project-based learning:</strong> Case studies, mock projects and assignments.</li>
+      <li><strong>One-on-one mentorship:</strong> Optional mentorship to build portfolios.</li>
+      <li><strong>Career-focused outcomes:</strong> Prepare for interviews and job market readiness.</li>
+    </ul>
+
+    <h3>Delivery Formats</h3>
+    <p>Virtual live sessions, in-person workshops, self-paced courses, corporate training and career coaching.</p>
+
+    <p class="cta">Contact us to learn about upcoming batches, pricing and enrollment.</p>
+  </div>
+</section>
